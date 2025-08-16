@@ -1,0 +1,130 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite*
+.venv/
+venv/
+env/
+dist/
+build/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Data / models / indexes (keep folder via .gitkeep)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+indexes/*
+!indexes/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Gradio / caches
+gradio_cached_examples/
+.gradio/
+
+# LlamaIndex / LangChain artifacts (common)
+*.jsonl
+*.parquet
+.cache/
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+__MACOSX/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite*
+.venv/
+venv/
+env/
+.venv*/
+__pypackages__/
+pip-wheel-metadata/
+.python-version
+
+# Packaging / builds
+dist/
+build/
+.eggs/
+*.egg-info/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Env & secrets
+.env
+.env.*
+.envrc
+!.env.example
+
+# Data / models / indexes (keep folder via .gitkeep)
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+indexes/*
+!indexes/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Vector DB / model artifacts
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# Gradio / caches
+gradio_cached_examples/
+.gradio/
+.cache/
+
+# LlamaIndex / LangChain artifacts (common)
+*.parquet
+*.jsonl
+
+# Allow tiny, versioned eval files (overrides above)
+!eval_pairs.jsonl
+!notebooks/*.jsonl
